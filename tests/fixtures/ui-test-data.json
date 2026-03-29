@@ -1,0 +1,13 @@
+{
+    "ui_test_base_url": "https://www.saucedemo.com",
+    "ui_test_valid_credentials": {
+        "username": "standard_user",
+        "password": "secret_sauce"
+    },
+    "ui_test_checkout_information": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "postalCode": "12345"
+    }
+
+}

@@ -1,0 +1,29 @@
+{
+  "api_test_base_url": "https://restful-booker.herokuapp.com",
+  "api_test_valid_credentials": {
+    "username": "admin",
+    "password": "password123"
+  },
+  "booking": {
+    "firstname": "Booking",
+    "lastname": "Test",
+    "totalprice": 100,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-01-01",
+      "checkout": "2026-01-02"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "updated_booking": {
+    "firstname": "Updated",
+    "lastname": "Booking",
+    "totalprice": 150,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-02-02",
+      "checkout": "2027-02-03"
+    },
+    "additionalneeds": "Dinner"
+  }
+}

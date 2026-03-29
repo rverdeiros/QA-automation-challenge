@@ -1,0 +1,21 @@
+{
+  "name": "entrevista",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "rverdeiros <rverdeiros@hotmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api-tests.spec.ts",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "test:headed:ui": "playwright test --headed --ui",
+    "test:headed:debug": "playwright test --headed --debug",
+    "test:headed:ui:debug": "playwright test --headed --ui --debug"
+  }
+}
